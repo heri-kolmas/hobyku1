@@ -1,10 +1,70 @@
 #EXTM3U
 
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",TARZAN BOY (BALTIMORA)
-http://65.186.78.52/MUSIC/ORIG/T/Top%20Hits/1986/073%20-%20Baltimora%20-%20Tarzan%20Boy.mp3
+http://84.54.191.178:5555/Music/Lobby/Gold/18.%20Baltimora%20-%20Tarzan%20Boy.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",NOTORIOUS (DURAN DURAN)
+http://84.54.191.178:5555/Music/Lobby/Gold/05.%20Notorious%20-%20Duran%20Duran.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",WAKE ME UP BEFORE YOU GO GO (WHAM)
+http://84.54.191.178:5555/Music/Lobby/Gold/12.%20Wake%20Me%20Up%20Before%20You%20Go%20Go%20-%20Wham.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",BILLY JEAN MICHAEL JACKSON)
+http://84.54.191.178:5555/Music/Lobby/Gold/02.%20Michael%20Jackson%20-%20Billy%20Jean,%201982.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",LA IS LA BONITA (MADONNA)
+http://84.54.191.178:5555/Music/Lobby/Gold/16.%20Madonna%20-%20La%20Isla%20Bonita.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",I WANT TO BACK FREE (QUEEN)
+http://84.54.191.178:5555/Music/Lobby/Gold/22.%20Queen%20-%20I%20Want%20To%20Break%20Free.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",THE FINAL COUNDOWN (EUROPE)
+http://84.54.191.178:5555/Music/Lobby/Gold/59.%20Europe%20-%20The%20Final%20Coundown.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",TAKE MY BREATH AWAY (BERLIN)
+http://84.54.191.178:5555/Music/Lobby/Romantic/09.%20Berlin%20-%20Take%20my%20breath%20away.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",HERE WITHOUT YOU (3 DOORS DOWN)
+http://84.54.191.178:5555/Music/Lobby/Romantic/02.%203%20doors%20down%20-%20here%20without%20you.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",ANOTHER DAY IN PARADISE (PHILL COLINS)
+http://84.54.191.178:5555/Music/Lobby/Romantic/08.%20Phil%20Colins%20-%20Another%20Day%20In%20Paradise.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",SUZANA (THE ART COMPANY)
+http://84.54.191.178:5555/Music/Lobby/Romantic/28.%20Art%20Company%20-%20Suzana.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",HOTEL CALIFORNIA (THE EAGLES)
+http://84.54.191.178:5555/Music/Lobby/Romantic/39.%20The%20Eagles%20-%20Hotel%20California.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",HELLO (LIONEL RICHIE)
+http://84.54.191.178:5555/Music/Lobby/Romantic/41.%20Lionel%20Richie%20-%20Hello.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",PLEASE FOR GIVE ME (BRYAN ADAMS)
+http://84.54.191.178:5555/Music/Lobby/Romantic/42.%20Bryan%20Adams%20-%20Please%20forgive%20me.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",WHAT CAN I DO (SMOKIE)
+http://84.54.191.178:5555/Music/Lobby/Romantic/60.%20Smokie%20-%20What%20Can%20I%20Do.MP3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",I WANT TO KNOW WHAT LOVE IS (FOREIGNER)
+http://84.54.191.178:5555/Music/Lobby/Romantic/65.%20Foreigner%20-%20I%20Want%20To%20Know%20What%20Love%20Is.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",RIGHT HERE WAITING (RICHARD MARK)
+http://84.54.191.178:5555/Music/Lobby/Romantic/94.%20Kuschelrock%204%20(CD%201)%20-%2013%20-%20Richard%20Marx%20-%20Right%20Here%20Waiting.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",ALWAYS SOMEWHERE (SCORPIONS)
+http://84.54.191.178:5555/Music/Lobby/Romantic/109.%20Scorpions%20-%20Always%20Somewhere.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",LOVE HURTS (NAZARETH)
+http://84.54.191.178:5555/Music/Lobby/Romantic/124.%20Nazareth%20-%20Love%20Hurts.MP3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",GOING HOME (KENNY G)
+http://84.54.191.178:5555/Music/Reastaurant/Instrumental%201/98%20Kenny%20G%20-%20Going%20Home.mp3
 
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",ALONE (HEART)
 http://www.ashleecadell.com/xyzstorelibrary/Various%20Artists/The%20All%20Time%20Greatest%20Rock%20Songs%20Of%20The%2060s,%2070s,%2080s%20And%2090s%20(1997)/15%20-%20Alone.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",DUST IN THE WIND (KANSAS)
+http://84.54.191.178:5555/Music/Lobby/Romantic/103.%20Kansas%20-%20Dust%20In%20The%20Wind.MP3
 
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",LOST IN YOUR EYES (DEBBIE GIBSON)
 http://tokopsa.com:100/MUSIC/Debbie%20Gibson%20-%20Lost%20In%20Your%20Eyes.mp3
