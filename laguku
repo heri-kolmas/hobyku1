@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",VIVA FOREVER(SPICE GIRLS)
+https://darklands-sewer-system.eu/outlet/AV/MP3S/SpiceGirls/SpiceWorld_Viva_Forever.mp3
+
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",IT MUST HAVE BEEN LOVE(ROXXETE)
 https://www.darklands-sewer-system.eu/outlet/AV/MP3S/Roxette/Roxette%20-%201990%20-%20It%20Must%20Have%20Been%20Love/01%20It%20Must%20Have%20Been%20Love.mp3
 
@@ -59,6 +62,9 @@ http://84.54.191.178:5555/Music/Lobby/Romantic/08.%20Phil%20Colins%20-%20Another
 
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",SUZANA (THE ART COMPANY)
 http://84.54.191.178:5555/Music/Lobby/Romantic/28.%20Art%20Company%20-%20Suzana.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",HEAVEN (BRYAN ADAMS)
+https://darklands-sewer-system.eu/outlet/AV/MP3S/BryanAdams/Greatest_Hits/08%20Heaven.mp3
 
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",HOTEL CALIFORNIA (THE EAGLES)
 http://84.54.191.178:5555/Music/Lobby/Romantic/39.%20The%20Eagles%20-%20Hotel%20California.mp3
