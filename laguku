@@ -54,6 +54,9 @@ http://84.54.191.178:5555/Music/Lobby/Romantic/42.%20Bryan%20Adams%20-%20Please%
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",WHAT CAN I DO (SMOKIE)
 http://84.54.191.178:5555/Music/Lobby/Romantic/60.%20Smokie%20-%20What%20Can%20I%20Do.MP3
 
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",boys do fallin love (robin gibb)
+http://www.djnutte.com/Music/CDComplete/Bee%20Gees%20Discografia/Bee%20Gees%20Discografia/part3/1984%20-%20Robin%20Gibb%20-%20Secret%20Agent/Robin%20Gibb%20-%20Secret%20Agent%20-01-%20Boys%20Do%20Fall%20In%20Love.mp3
+
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",I WANT TO KNOW WHAT LOVE IS (FOREIGNER)
 http://84.54.191.178:5555/Music/Lobby/Romantic/65.%20Foreigner%20-%20I%20Want%20To%20Know%20What%20Love%20Is.mp3
 
@@ -96,6 +99,9 @@ http://212.200.115.2:8012/muzika/80/Alfa%20%20Ville%20-%20Big%20In%20Japan.mp3
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",GIRL YOU KNOW IS TRUE (MILLI VANILLI)
 http://212.200.115.2:8012/muzika/80/Milli%20Vanilli%20-%20Girl%20You%20Know%20It's%20True.mp3
 
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",I DO I DO (ABBA)
+https://www.darklands-sewer-system.eu/outlet/AV/MP3S/ABBA/Abba%20-%201975%20-%20Abba/07%20-%20I%20Do,%20I%20Do,%20I%20Do,%20I%20Do,%20I%20Do.mp3
+
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",CHERI CHERI LADY (MODERN TALKING)
 http://212.200.115.2:8012/muzika/80/Modern%20Talking%20-%20Cheri%20Cheri%20Lady.mp3
 
@@ -108,11 +114,17 @@ http://dora-robo.com/muzyka/70's-80's-90's%20/Michael%20Jackson%20-%20Thriller%2
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",99 LUFTBALLONS (NENA)
 http://dora-robo.com/muzyka/70's-80's-90's%20/Nena%20-%2099%20Luftballoons%20%5bMarch%201984%5d.mp3
 
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",FACE TO FACE (OLIVIA NEWTON JOHN)
+http://www.djnutte.com/Music/CDComplete/Bee%20Gees%20Discografia/Bee%20Gees%20Discografia/part3/1984%20-%20Barry%20Gibb%20-%20Now%20Voyager/Barry%20Gibb%20-%20Now%20Voyager%20-03-%20Face%20To%20Face%20(with%20Olivia%20Newton-John).mp3
+
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",NOTHING COMPARES (SINEAD O'CONNORS)
 http://dora-robo.com/muzyka/70's-80's-90's%20/Nothing%20Compares.mp3
 
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",EASY LOVER (PHIL COLLINS & PHILIP BAILEY)
 http://dora-robo.com/muzyka/70's-80's-90's%20/Phil%20Collins%20%26%20Philip%20Bailey%20-%20Easy%20Lover.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",MAMA MIA (ABBA)
+https://www.darklands-sewer-system.eu/outlet/AV/MP3S/ABBA/Abba%20-%201975%20-%20Abba/01%20-%20Mamma%20Mia.mp3
 
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",ONE MORE NIGHT (PHIL COLLINS)
 http://dora-robo.com/muzyka/70's-80's-90's%20/Phil%20Collins%20-%20One%20More%20Night%20%5bApril%201985%5d.mp3
@@ -126,6 +138,27 @@ http://dora-robo.com/muzyka/70's-80's-90's%20/Rockwell%20-%20Somebody's%20Watchi
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",HERE I GO AGAIN (WHITESNAKE)
 http://dora-robo.com/muzyka/70's-80's-90's%20/Whitesnake%20-%20Here%20I%20go%20again%20(performed%20by%20Marcel).mp3
 
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",SUPER TROUPER (ABBA)
+https://www.darklands-sewer-system.eu/outlet/AV/MP3S/ABBA/Abba%20-%201980%20-%20Super%20Trouper/02%20-%20The%20Winner%20Takes%20It%20All.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",THE WINNER TAKE IT ALL (ABBA)
+https://www.darklands-sewer-system.eu/outlet/AV/MP3S/ABBA/Abba%20-%201980%20-%20Super%20Trouper/01%20-%20Super%20Trouper.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",THANK YOU FOR THE MUSIC (ABBA)
+https://www.darklands-sewer-system.eu/outlet/AV/MP3S/ABBA/Abba%20-%201977%20-%20The%20Album/07%20-%20Thank%20You%20For%20The%20Music.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",CHIQUITITA (ABBA)
+https://www.darklands-sewer-system.eu/outlet/AV/MP3S/ABBA/Gold_Chiquitita.mp3.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",DANCING QUEEN (ABBA)
+https://www.darklands-sewer-system.eu/outlet/AV/MP3S/ABBA/Abba%20-%201976%20-%20Arrival/02%20-%20Dancing%20Queen.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",MONEY MONEY (ABBA)
+https://www.darklands-sewer-system.eu/outlet/AV/MP3S/ABBA/Abba%20-%201976%20-%20Arrival/06%20-%20Money,%20Money,%20Money.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",FERNANDO (ABBA)
+https://www.darklands-sewer-system.eu/outlet/AV/MP3S/ABBA/Abba%20-%201976%20-%20Arrival/12%20-%20Fernando.mp3
+
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",OWNER LONELY HEART (YESS)
 http://dora-robo.com/muzyka/70's-80's-90's%20/Yes%20-%20Owner%20Of%20A%20Lonely%20Heart%20%5bJanuary%201984%5d.mp3
 
@@ -134,6 +167,9 @@ https://www.groovydomain.com/gallery/music/ORIGINAL/Madonna/The%20Immaculate%20C
 
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",ALL THAT SHE WANT (ACE OF BASE)
 http://dora-robo.com/muzyka/70's-80's-90's%20/All%20That%20She%20Wants.mp3
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",RING RING (ABBA)
+https://www.darklands-sewer-system.eu/outlet/AV/MP3S/ABBA/Abba%20-%201973%20-%20Ring%20Ring/01%20-%20Ring,%20Ring.mp3
 
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",BABY BABY (GLORIA ESTEFAN)
 http://dora-robo.com/muzyka/70's-80's-90's%20/Baby%20Baby.mp3
@@ -161,6 +197,9 @@ https://www.groovydomain.com/gallery/music/ORIGINAL/Madonna/The%20Immaculate%20C
 
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",A KIND OF MAGIC (QUEEN)
 http://miya.nipah.moe:81/public/music/1986%20-%20A%20Kind%20of%20Magic/Disc%201%20-%20A%20Kind%20of%20Magic/02%20-%20A%20Kind%20of%20Magic.flac
+
+#EXTINF:-1  tvg-logo=" " group-title="OLDIES",NINA PRETTY (ABBA)
+https://www.darklands-sewer-system.eu/outlet/AV/MP3S/ABBA/Abba%20-%201973%20-%20Ring%20Ring/06%20-%20Nina,%20Pretty%20Ballerina.mp3
 
 #EXTINF:-1  tvg-logo=" " group-title="OLDIES",I TURN TO YOU (CHRISTINA AGUILERA)
 https://www.lofgrens.org/Lauryn/Bumps/Christina%20Aguilera/Christina%20Aguilera%20-%20I%20Turn%20To%20You.mp3
